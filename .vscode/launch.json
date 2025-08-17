@@ -1,0 +1,140 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "AppConfig",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.AppConfig",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.Main",
+            "projectName": "hello-plugin"
+        },
+        {
+            "type": "java",
+            "name": "Main(1)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.Main",
+            "projectName": "maven-hello"
+        },
+        {
+            "type": "java",
+            "name": "AppConfig",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.AppConfig",
+            "projectName": "spring-aop-logging"
+        },
+        {
+            "type": "java",
+            "name": "AppConfig(1)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.AppConfig",
+            "projectName": "spring-aop-metrics"
+        },
+        {
+            "type": "java",
+            "name": "AppConfig(2)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.AppConfig",
+            "projectName": "spring-data-dao"
+        },
+        {
+            "type": "java",
+            "name": "AppConfig(3)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.AppConfig",
+            "projectName": "spring-data-hibernate"
+        },
+        {
+            "type": "java",
+            "name": "AppConfig(4)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.AppConfig",
+            "projectName": "spring-data-jdbc"
+        },
+        {
+            "type": "java",
+            "name": "AppConfig(5)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.AppConfig",
+            "projectName": "spring-data-mybatis"
+        },
+        {
+            "type": "java",
+            "name": "AppConfig(6)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.AppConfig",
+            "projectName": "spring-ioc-annoconfig"
+        },
+        {
+            "type": "java",
+            "name": "Main(2)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.Main",
+            "projectName": "spring-ioc-appcontext"
+        },
+        {
+            "type": "java",
+            "name": "AppConfig(7)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.AppConfig",
+            "projectName": "spring-web-mvc-rest"
+        },
+        {
+            "type": "java",
+            "name": "AppConfig(8)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.AppConfig",
+            "projectName": "spring-web-mvc"
+        },
+        {
+            "type": "java",
+            "name": "Main(3)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.Main",
+            "projectName": "web-filter-cache"
+        },
+        {
+            "type": "java",
+            "name": "Main(4)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.Main",
+            "projectName": "web-listener"
+        },
+        {
+            "type": "java",
+            "name": "Main(5)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.Main",
+            "projectName": "web-mvc"
+        },
+        {
+            "type": "java",
+            "name": "Main(6)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.Main",
+            "projectName": "web-servlet-deploy"
+        },
+        {
+            "type": "java",
+            "name": "Main(7)",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.Main",
+            "projectName": "web-servlet-embedded"
+        }
+    ]
+}
