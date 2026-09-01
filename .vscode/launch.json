@@ -6,10 +6,17 @@
     "configurations": [
         {
             "type": "java",
-            "name": "AppConfig",
+            "name": "Application",
+            "request": "launch",
+            "mainClass": "com.itranswarp.learnjava.Application",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "spring-web-mvc (AppConfig)",
             "request": "launch",
             "mainClass": "com.itranswarp.learnjava.AppConfig",
-            "projectName": ""
+            "projectName": "spring-web-mvc"
         },
         {
             "type": "java",
@@ -93,13 +100,6 @@
             "request": "launch",
             "mainClass": "com.itranswarp.learnjava.AppConfig",
             "projectName": "spring-web-mvc-rest"
-        },
-        {
-            "type": "java",
-            "name": "AppConfig(8)",
-            "request": "launch",
-            "mainClass": "com.itranswarp.learnjava.AppConfig",
-            "projectName": "spring-web-mvc"
         },
         {
             "type": "java",
