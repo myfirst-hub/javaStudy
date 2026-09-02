@@ -49,7 +49,8 @@ public class UserController {
     }
 
     @PostMapping("/register")
-    public ModelAndView doRegister(@RequestParam("email") String email, @RequestParam("password") String password, @RequestParam("name") String name) {
+    public ModelAndView doRegister(@RequestParam("email") String email, @RequestParam("password") String password,
+            @RequestParam("name") String name) {
         try {
             User user = userService.register(email, password, name);
             logger.info("user registered: {}", user.getEmail());
@@ -69,7 +70,8 @@ public class UserController {
     }
 
     @PostMapping("/signin")
-    public ModelAndView doSignin(@RequestParam("email") String email, @RequestParam("password") String password, HttpSession session) {
+    public ModelAndView doSignin(@RequestParam("email") String email, @RequestParam("password") String password,
+            HttpSession session) {
         try {
             User user = userService.signin(email, password);
             session.setAttribute(KEY_USER, user);

@@ -5,10 +5,11 @@ spring:
   application:
     name: ${APP_NAME:unnamed}
   datasource:
-    url: jdbc:hsqldb:file:testdb
-    username: sa
-    password:
-    dirver-class-name: org.hsqldb.jdbc.JDBCDriver
+    url: jdbc:mysql://127.0.0.1:3306/learnjdbc
+    username: root
+    password: root@123
+    # driver-class-name: com.mysql.cj.jdbc.Driver
+    driver: com.mysql.cj.jdbc.Driver
     # HikariCP配置:
     hikari:
       auto-commit: false
